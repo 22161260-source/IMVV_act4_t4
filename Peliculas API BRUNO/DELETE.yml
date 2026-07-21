@@ -1,0 +1,18 @@
+info:
+  name: DELETE
+  type: http
+  seq: 8
+
+http:
+  method: DELETE
+  url: http://127.0.0.1:8000/api/peliculas/1
+  headers:
+    - name: Authorization
+      value: Bearer 2|esYnBDgimUSeZqnBgwlmBwIpCSse5wBBNuBDELCNf0660504
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

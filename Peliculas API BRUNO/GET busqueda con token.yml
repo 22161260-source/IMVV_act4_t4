@@ -1,0 +1,18 @@
+info:
+  name: GET busqueda con token
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: http://127.0.0.1:8000/api/peliculas
+  headers:
+    - name: Authorization
+      value: Bearer 2|esYnBDgimUSeZqnBgwlmBwIpCSse5wBBNuBDELCNf0660504
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

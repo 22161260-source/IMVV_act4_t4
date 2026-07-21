@@ -1,0 +1,32 @@
+info:
+  name: POST id
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://127.0.0.1:8000/api/peliculas
+  headers:
+    - name: Authorization
+      value: Bearer 1|Q9giMgfVE0FhFvRi1kYpIe8bt62ZYnZIoQ80K1WS457166ef
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+          "titulo": "Interestelar",
+          "director": "Christopher Nolan",
+          "anio": 2014,
+          "genero": "Ciencia Ficcion",
+          "precio": 150
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
